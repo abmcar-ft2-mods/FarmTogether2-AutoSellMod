@@ -1,10 +1,10 @@
 # FarmTogether2.AutoSellMod
 
-FarmTogether2.AutoSellMod 是 Farm Together 2 的 BepInEx IL2CPP Mod。当前版本为 `1.1.3`。Mod 会定期扫描农场仓库和已放置的城镇商店，在资源达到设定比例后自动出售超出目标比例的部分。
+FarmTogether2.AutoSellMod 是 Farm Together 2 的 BepInEx IL2CPP Mod。当前版本为 `1.1.4`。Mod 会定期扫描农场仓库和已放置的城镇商店，在资源达到设定比例后自动出售超出目标比例的部分。
 
 ## 支持的游戏版本
 
-当前兼容目标为 Steam build `24184988`。加载时会校验 `GameAssembly.dll` 与 `global-metadata.dat` 的 SHA-256；文件缺失或指纹不符时只记录警告，不再停用整个插件，出售逻辑会继续按当前游戏 API 加载。
+当前兼容目标为 Steam build `26706497`。加载时会校验 `GameAssembly.dll` 与 `global-metadata.dat` 的 SHA-256；文件缺失或指纹不符时只记录警告，不再停用整个插件，出售逻辑会继续按当前游戏 API 加载。
 
 ## 前置组件
 
@@ -14,7 +14,7 @@ FarmTogether2.AutoSellMod 是 Farm Together 2 的 BepInEx IL2CPP Mod。当前版
 
 ## 下载、安装与卸载
 
-从 GitHub Release 下载 `FarmTogether2.AutoSellMod-v1.1.3.zip`，将压缩包内的 `BepInEx` 目录合并到游戏根目录。安装后的 DLL 路径应为：
+从 GitHub Release 下载 `FarmTogether2.AutoSellMod-v1.1.4.zip`，将压缩包内的 `BepInEx` 目录合并到游戏根目录。安装后的 DLL 路径应为：
 
 ```text
 BepInEx/plugins/FarmTogether2.AutoSellMod/FarmTogether2.AutoSellMod.dll
@@ -23,7 +23,7 @@ BepInEx/plugins/FarmTogether2.AutoSellMod/FarmTogether2.AutoSellMod.dll
 启动游戏后，BepInEx 日志应包含：
 
 ```text
-Loading [FarmTogether2.AutoSellMod 1.1.3]
+Loading [FarmTogether2.AutoSellMod 1.1.4]
 ```
 
 卸载时删除 `BepInEx/plugins/FarmTogether2.AutoSellMod` 目录。不要把 reference assembly、stub 或 IL2CPP interop DLL 复制进游戏的插件目录。

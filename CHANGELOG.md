@@ -2,6 +2,13 @@
 
 本文件记录 FarmTogether2.AutoSellMod 的版本变化。
 
+## [1.1.4] - 2026-12-07
+
+### 变更
+
+- 适配 Steam build `26706497`，更新 `GameAssembly.dll` 与 `global-metadata.dat` 指纹。
+- 对照本机 interop 核对出售路径调用的游戏方法，方法签名与 build `24184988` 一致。`FarmResourceType.Count` 从 52 变为 53，商店扫描数组按这个常量分配。
+
 ## [1.1.3] - 2026-07-15
 
 ### 变更

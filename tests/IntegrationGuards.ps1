@@ -152,14 +152,14 @@ $project = Get-Content -Raw -LiteralPath (Join-Path $repoRoot 'src/FarmTogether2
 $readme = Get-Content -Raw -LiteralPath (Join-Path $repoRoot 'README.md')
 $modConfig = Get-Content -Raw -LiteralPath (Join-Path $repoRoot 'mod.json') | ConvertFrom-Json
 
-if ($project -notmatch '<Version>1\.1\.3</Version>') {
-    Add-GuardFailure 'AutoSell release must be version 1.1.3.'
+if ($project -notmatch '<Version>1\.1\.4</Version>') {
+    Add-GuardFailure 'AutoSell release must be version 1.1.4.'
 }
-if ($readme -notmatch 'Loading \[FarmTogether2\.AutoSellMod 1\.1\.3\]') {
-    Add-GuardFailure 'README load verification must reference AutoSell version 1.1.3.'
+if ($readme -notmatch 'Loading \[FarmTogether2\.AutoSellMod 1\.1\.4\]') {
+    Add-GuardFailure 'README load verification must reference AutoSell version 1.1.4.'
 }
-if ($modConfig.supportedSteamBuild -cne '24184988') {
-    Add-GuardFailure 'AutoSell manifest must target Steam build 24184988.'
+if ($modConfig.supportedSteamBuild -cne '26706497') {
+    Add-GuardFailure 'AutoSell manifest must target Steam build 26706497.'
 }
 if ($readme -notmatch '奖章.*钻石.*金币') {
     Add-GuardFailure 'README must document AutoSell currency priority.'
